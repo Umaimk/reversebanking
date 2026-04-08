@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Send Money - Reverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Send Money (Reverse)</h2>
+
+  <div class="balance" id="balance">Balance: Rs. 50,000</div>
+  <input type="text" id="amount" placeholder="Enter Amount">
+  <input type="text" id="receiver" placeholder="Receiver Name">
+
+  <br>
+  <!-- Reversed buttons -->
+  <button onclick="cancelTransaction()">Send Money</button>
+  <button class="cancel" onclick="sendMoney()">Cancel</button>
+
+  <p id="message"></p>
+
+  <div class="history" id="history">
+    <strong>Transaction History:</strong>
+    <ul id="historyList"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
